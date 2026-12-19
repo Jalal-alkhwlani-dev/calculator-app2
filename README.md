@@ -50,3 +50,23 @@ You can add an image or a code block, too.
 
 
 
+
+Here is a simple flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+
+
+
+
+
+
+
+
+
